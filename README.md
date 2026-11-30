@@ -114,7 +114,6 @@ ders/randevu bilgilerinden oluşturuldu. **Sitede görünen hiçbir yer tutucu y
       (`membership: []`) boş. Hakemlik yaptığınız dergiler, düzenleme kurulu
       üyelikleri, dernek üyelikleri varsa ekleyin — dolu bölümler kendiliğinden
       görünür, boş kalanlar hiç çıkmaz.
-- [ ] `data/projects.js` → **QuakeMLab'ın destekleyen kurumu**.
 - [ ] `data/courses.js` → **ders izlenceleri**. PDF'i `assets/files/` altına
       koyup `syllabus` alanına yolunu yazın; dersin altında indirme bağlantısı
       belirir.

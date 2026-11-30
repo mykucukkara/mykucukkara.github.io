@@ -13,7 +13,7 @@
      desc    Açıklama — { tr, en }
      link    Proje web sayfası
 
-   NOT: Burs numarası ve QuakeMLab'ın destekleyen kurumu hâlâ eksik.
+   NOT: 2211-C burs numarası hâlâ eksik.
    ========================================================================== */
 
 window.PROJECTS = [
@@ -41,19 +41,21 @@ window.PROJECTS = [
 
   {
     title: {
-      tr: "QuakeMLab — Derin Öğrenme ile Otomatik Sismik Faz Belirleme",
-      en: "QuakeMLab — Deep Learning-Based Automated Seismic Phase Picking"
+      tr: "Makine Öğrenmesi Tabanlı Deprem Odak Parametrelerinin Belirlenmesine Yönelik Bir Sistemin Geliştirilmesi",
+      en: "Development of a Machine Learning-Based System for Determining Earthquake Source Parameters"
     },
-    funder: "[DESTEKLEYEN KURUM — doldurun]",
-    code: "",
+    funder: "TÜBİTAK 1001",
+    code: "124E294",
     role: { tr: "Araştırmacı", en: "Researcher" },
     start: 2025,
-    end: null,
+    end: 2026,
     desc: {
-      tr: "PhaseNet tabanlı derin öğrenme modelleriyle sismik dalga fazlarının otomatik belirlenmesi üzerine " +
-          "yürütülen çok disiplinli proje. İlk aşama sonuçları EGU General Assembly 2026'da sunuldu.",
-      en: "A multidisciplinary project on automated picking of seismic wave phases using PhaseNet-based deep " +
-          "learning models. First-phase results were presented at the EGU General Assembly 2026."
+      tr: "QuakeMLab adıyla yürütülen çok disiplinli proje, deprem odak parametrelerinin makine öğrenmesiyle " +
+          "belirlenmesine yönelik bir sistem geliştiriyor. İlk aşamada PhaseNet tabanlı derin öğrenme modelleriyle " +
+          "sismik dalga fazlarının otomatik belirlenmesi çalışıldı; sonuçlar EGU General Assembly 2026'da sunuldu.",
+      en: "A multidisciplinary project, run under the name QuakeMLab, developing a machine learning-based system " +
+          "for determining earthquake source parameters. Its first phase studied automated picking of seismic wave " +
+          "phases with PhaseNet-based deep learning models; the results were presented at the EGU General Assembly 2026."
     },
     link: "https://doi.org/10.5194/egusphere-egu26-8055"
   }
