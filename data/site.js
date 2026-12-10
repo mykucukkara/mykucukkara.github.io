@@ -133,9 +133,10 @@ window.SITE = {
     /* --- Ana sayfa --- */
     home: {
       bio: [
-        "Sakarya Uygulamalı Bilimler Üniversitesi Teknoloji Fakültesi Bilgisayar Mühendisliği Bölümü'nde Dr. Öğretim Üyesiyim. Çalışmalarım <strong>kuantum makine öğrenmesinin siber güvenlik problemlerine uygulanması</strong> üzerinde yoğunlaşıyor: kuantum sinir ağları ve varyasyonel kuantum sınıflandırıcılarıyla saldırı tespiti, DDoS sınıflandırması ve nesnelerin interneti güvenliği.",
+        "Sakarya Uygulamalı Bilimler Üniversitesi Teknoloji Fakültesi Bilgisayar Mühendisliği Bölümü'nde Dr. Öğretim Üyesi olarak çalışıyor, bölümün sanayiden sorumlu başkan yardımcılığını yürütüyorum. Araştırmalarım <strong>kuantum makine öğrenmesinin siber güvenlik problemlerine uygulanması</strong> üzerinde yoğunlaşıyor: kuantum sinir ağları ve varyasyonel kuantum sınıflandırıcılarıyla saldırı tespiti, DDoS sınıflandırması ve nesnelerin interneti güvenliği.",
         "Doktoramı 2026'da Sakarya Üniversitesi'nde, “A New Hybrid Quantum Neural Network Model for Attack Detection in Cybersecurity” başlıklı tezle tamamladım; çalışma <strong>TÜBİTAK BİDEB 2211-C Yurt İçi Öncelikli Alanlar Doktora Burs Programı</strong> kapsamında desteklendi. Lisans ve yüksek lisans derecelerimi Karabük Üniversitesi Bilgisayar Mühendisliği Bölümü'nden aldım.",
-        "2025'in ilk yarısında <strong>Letonya Üniversitesi Kuantum Hesaplama Bilimi Merkezi</strong>'nde, 2023 baharında ise İtalya'da <strong>Salento Üniversitesi</strong>'nde misafir araştırmacı olarak bulundum. Kuantum makine öğrenmesinin yanı sıra <strong>sanal ve genişletilmiş gerçeklik</strong> alanında çalışıyorum; mimarlık ve cerrahi eğitiminde iş birlikçi VR ortamları üzerine yayınlarım bulunuyor."
+        "2025'in ilk yarısında <strong>Letonya Üniversitesi Kuantum Hesaplama Bilimi Merkezi</strong>'nde, 2023 baharında ise İtalya'da <strong>Salento Üniversitesi</strong>'nde misafir araştırmacı olarak bulundum. Kuantum makine öğrenmesinin yanı sıra <strong>sanal ve genişletilmiş gerçeklik</strong> alanında çalışıyorum; mimarlık ve cerrahi eğitiminde iş birlikçi VR ortamları üzerine yayınlarım bulunuyor.",
+        "Derin öğrenmenin sismolojiye uygulanması da çalışma alanlarım arasında: TÜBİTAK 1001 destekli <strong>QuakeMLab</strong> projesinde sismik faz belirleme üzerine çalışıyorum ve COST Action CA24101 <strong>FuSe</strong> ağının iki çalışma grubunda yer alıyorum."
       ],
 
       researchHeading: "Araştırma Alanları",
@@ -289,9 +290,10 @@ window.SITE = {
 
     home: {
       bio: [
-        "I am an Assistant Professor in the Department of Computer Engineering, Faculty of Technology, Sakarya University of Applied Sciences. My work centres on <strong>applying quantum machine learning to cyber security problems</strong>: intrusion detection with quantum neural networks and variational quantum classifiers, DDoS classification, and Internet of Things security.",
+        "I am an Assistant Professor in the Department of Computer Engineering, Faculty of Technology, Sakarya University of Applied Sciences, where I also serve as Deputy Head of Department responsible for industry relations. My research centres on <strong>applying quantum machine learning to cyber security problems</strong>: intrusion detection with quantum neural networks and variational quantum classifiers, DDoS classification, and Internet of Things security.",
         "I completed my Ph.D. in 2026 at Sakarya University with the dissertation “A New Hybrid Quantum Neural Network Model for Attack Detection in Cybersecurity”, supported by the <strong>TÜBİTAK BİDEB 2211-C National Priority Areas Doctoral Scholarship Programme</strong>. I hold B.Sc. and M.Sc. degrees in Computer Engineering from Karabük University.",
-        "In the first half of 2025 I was a visiting researcher at the <strong>Center for Quantum Computing Science, University of Latvia</strong>, and in spring 2023 at the <strong>University of Salento</strong> in Italy. Alongside quantum machine learning I work on <strong>virtual and extended reality</strong>, with publications on collaborative VR environments in architectural and surgical education."
+        "In the first half of 2025 I was a visiting researcher at the <strong>Center for Quantum Computing Science, University of Latvia</strong>, and in spring 2023 at the <strong>University of Salento</strong> in Italy. Alongside quantum machine learning I work on <strong>virtual and extended reality</strong>, with publications on collaborative VR environments in architectural and surgical education.",
+        "I also apply deep learning to seismology: I work on seismic phase picking in the TÜBİTAK 1001-funded <strong>QuakeMLab</strong> project, and I am a member of two working groups in COST Action CA24101 <strong>FuSe</strong>."
       ],
 
       researchHeading: "Research Interests",

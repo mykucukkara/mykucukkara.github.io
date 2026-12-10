@@ -9,7 +9,9 @@
      code    Proje / burs numarası
      role    Görev — { tr, en }
      start   Başlangıç yılı
-     end     Bitiş yılı; devam ediyorsa null (o zaman "Devam eden" bölümünde çıkar)
+     end     Bitiş yılı. null ya da içinde bulunulan yıldan sonraki bir yılsa
+             "Devam eden" bölümünde çıkar; o yıl geçince kendiliğinden
+             "Tamamlanan"a taşınır.
      desc    Açıklama — { tr, en }
      link    Proje web sayfası
 
@@ -17,6 +19,32 @@
    ========================================================================== */
 
 window.PROJECTS = [
+
+  {
+    title: {
+      tr: "Testing Fundamental Physics with Seismology (FuSe)",
+      en: "Testing Fundamental Physics with Seismology (FuSe)"
+    },
+    funder: "COST",
+    code: "CA24101",
+    role: {
+      tr: "Çalışma Grubu Üyesi (WG3, WG4)",
+      en: "Working Group Member (WG3, WG4)"
+    },
+    start: 2026,
+    end: 2029,
+    desc: {
+      tr: "Sismoloji aracılığıyla temel fiziğin sınanmasını amaçlayan, Ekim 2025 – Ekim 2029 arasında " +
+          "yürütülen Avrupa araştırma ağı. Aralık 2026'dan bu yana iki çalışma grubunda yer alıyorum: " +
+          "WG3 <em>Data integration and engineering</em> (veri bütünleştirme ve mühendisliği) ve " +
+          "WG4 <em>Experiments, observations and instrumentation</em> (deneyler, gözlemler ve enstrümantasyon).",
+      en: "A European research network, running from October 2025 to October 2029, that aims to test " +
+          "fundamental physics through seismology. Since December 2026 I have been a member of two working " +
+          "groups: WG3 <em>Data integration and engineering</em> and WG4 <em>Experiments, observations " +
+          "and instrumentation</em>."
+    },
+    link: "https://www.cost.eu/actions/CA24101/"
+  },
 
   {
     title: {

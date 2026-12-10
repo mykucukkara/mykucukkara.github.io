@@ -607,9 +607,12 @@
       '</section>';
     }
 
+    // Bitiş yılı boş ya da henüz gelmemişse proje "devam eden" sayılır
+    var thisYear = new Date().getFullYear();
+    function ongoing(p) { return !p.end || p.end > thisYear; }
     return head +
-      block(all.filter(function (p) { return !p.end; }), t.ui.ongoing) +
-      block(all.filter(function (p) { return !!p.end; }), t.ui.completed);
+      block(all.filter(ongoing), t.ui.ongoing) +
+      block(all.filter(function (p) { return !ongoing(p); }), t.ui.completed);
   }
 
   /* Dersler sayfası */

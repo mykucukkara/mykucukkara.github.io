@@ -15,6 +15,14 @@
 window.NEWS = [
 
   {
+    date: "2026-12",
+    text: {
+      tr: "COST Action <a href=\"https://www.cost.eu/actions/CA24101/\">CA24101 — Testing Fundamental Physics with Seismology (FuSe)</a> ağının <strong>WG3 (Data integration and engineering)</strong> ve <strong>WG4 (Experiments, observations and instrumentation)</strong> çalışma gruplarına kabul edildim.",
+      en: "Joined <strong>WG3 (Data integration and engineering)</strong> and <strong>WG4 (Experiments, observations and instrumentation)</strong> of COST Action <a href=\"https://www.cost.eu/actions/CA24101/\">CA24101 — Testing Fundamental Physics with Seismology (FuSe)</a>."
+    }
+  },
+
+  {
     date: "2026-11",
     text: {
       tr: "Bölümümüzde <strong>Dr. Öğretim Üyesi</strong> olarak göreve başladım; aynı ay sanayiden sorumlu <strong>Bölüm Başkan Yardımcılığı</strong> görevini de üstlendim.",
