@@ -127,12 +127,19 @@ window.CV = {
   administrative: [
     {
       period: { tr: "Kas 2026 – günümüz", en: "Nov 2026 – present" },
-      title: { tr: "Bölüm Başkan Yardımcısı", en: "Deputy Head of Department" },
+      title: {
+        tr: "Bölüm Başkan Yardımcısı (Sanayiden Sorumlu)",
+        en: "Deputy Head of Department (Industry Relations)"
+      },
       org: {
         tr: "Bilgisayar Mühendisliği Bölümü, Teknoloji Fakültesi, Sakarya Uygulamalı Bilimler Üniversitesi",
         en: "Department of Computer Engineering, Faculty of Technology, Sakarya University of Applied Sciences"
       },
-      note: { tr: "", en: "" }
+      note: {
+        tr: "Bölümün sanayi ile ilişkilerinden; işletmede mesleki eğitim (İME) ve staj süreçlerinden sorumlu.",
+        en: "Responsible for the department's industry relations, including workplace-based " +
+            "vocational training (İME) and student internships."
+      }
     },
     {
       period: { tr: "May 2026 – günümüz", en: "May 2026 – present" },

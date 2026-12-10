@@ -52,12 +52,16 @@ window.PROJECTS = [
     desc: {
       tr: "QuakeMLab adıyla yürütülen çok disiplinli proje, deprem odak parametrelerinin makine öğrenmesiyle " +
           "belirlenmesine yönelik bir sistem geliştiriyor. İlk aşamada PhaseNet tabanlı derin öğrenme modelleriyle " +
-          "sismik dalga fazlarının otomatik belirlenmesi çalışıldı; sonuçlar EGU General Assembly 2026'da sunuldu.",
+          "sismik dalga fazlarının otomatik belirlenmesi çalışıldı; sonuçlar EGU General Assembly 2026'da sunuldu. " +
+          "Önceden eğitilmiş faz belirleyicilerin Marmara Bölgesi'ndeki operasyonel değerlendirmesi " +
+          "<em>Journal of Seismology</em> dergisinde yayımlandı.",
       en: "A multidisciplinary project, run under the name QuakeMLab, developing a machine learning-based system " +
           "for determining earthquake source parameters. Its first phase studied automated picking of seismic wave " +
-          "phases with PhaseNet-based deep learning models; the results were presented at the EGU General Assembly 2026."
+          "phases with PhaseNet-based deep learning models; the results were presented at the EGU General Assembly 2026. " +
+          "An operational evaluation of pretrained phase pickers in the Marmara Region was published in " +
+          "<em>Journal of Seismology</em>."
     },
-    link: "https://doi.org/10.5194/egusphere-egu26-8055"
+    link: "https://quakemlab.sakarya.edu.tr/"
   }
 
 ];

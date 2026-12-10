@@ -17,8 +17,8 @@ window.NEWS = [
   {
     date: "2026-11",
     text: {
-      tr: "Bölümümüzde <strong>Dr. Öğretim Üyesi</strong> olarak göreve başladım; aynı ay <strong>Bölüm Başkan Yardımcılığı</strong> görevini de üstlendim.",
-      en: "Joined the department as an <strong>Assistant Professor</strong>, and in the same month took up the role of <strong>Deputy Head of Department</strong>."
+      tr: "Bölümümüzde <strong>Dr. Öğretim Üyesi</strong> olarak göreve başladım; aynı ay sanayiden sorumlu <strong>Bölüm Başkan Yardımcılığı</strong> görevini de üstlendim.",
+      en: "Joined the department as an <strong>Assistant Professor</strong>, and in the same month took up the role of <strong>Deputy Head of Department</strong> responsible for industry relations."
     }
   },
 

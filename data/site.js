@@ -53,10 +53,11 @@ window.SITE = {
 
     // Ana sayfada gösterilen ölçütler. Güncellemeyi unutursanız
     // yanlış bilgi vermemek için istediğinizi silebilirsiniz.
+    // Son güncelleme: 10 Aralık 2026, Google Scholar profilinden.
     metrics: [
-      { value: "104", label: { tr: "atıf",     en: "citations" }, source: "Google Scholar" },
-      { value: "4",   label: { tr: "h-indeks", en: "h-index"   }, source: "OpenAlex" },
-      { value: "3",   label: { tr: "i10",      en: "i10"       }, source: "OpenAlex" }
+      { value: "135", label: { tr: "atıf",     en: "citations" }, source: "Google Scholar" },
+      { value: "4",   label: { tr: "h-indeks", en: "h-index"   }, source: "Google Scholar" },
+      { value: "4",   label: { tr: "i10",      en: "i10"       }, source: "Google Scholar" }
     ]
   },
 
@@ -72,7 +73,7 @@ window.SITE = {
     // İdari görevler. Her öğe ana sayfada ayrı bir satır olur.
     // Boş liste ([]) bırakırsanız bu satırlar hiç görünmez.
     adminRole: [
-      "Bölüm Başkan Yardımcısı · Bilgisayar Mühendisliği Bölümü",
+      "Bölüm Başkan Yardımcısı (Sanayiden Sorumlu) · Bilgisayar Mühendisliği Bölümü",
       "Koordinatör Yardımcısı · Üniversite-İş Dünyası İş Birliği Koordinatörlüğü"
     ],
 
@@ -229,7 +230,7 @@ window.SITE = {
     // Birimin resmî İngilizce adı üniversitenin sitesinde bulunamadı;
     // kurum başka bir karşılık kullanıyorsa burayı ona göre düzeltin.
     adminRole: [
-      "Deputy Head of Department · Department of Computer Engineering",
+      "Deputy Head of Department (Industry Relations) · Department of Computer Engineering",
       "Deputy Coordinator · University–Business Collaboration Coordinatorship"
     ],
 

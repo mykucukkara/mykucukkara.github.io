@@ -24,7 +24,8 @@
      url       DOI yoksa doğrudan bağlantı
      pdf       Yerel PDF yolu — ör. "assets/files/2024-qute.pdf"
      note      Rozet metni — { tr, en } ya da düz metin
-     citations Atıf sayısı (isteğe bağlı, elle güncellenir)
+     citations Atıf sayısı (isteğe bağlı, elle güncellenir;
+              son güncelleme 10 Aralık 2026, Google Scholar)
      featured  true ise ana sayfadaki "Seçilmiş Yayınlar" listesinde çıkar
    ========================================================================== */
 
@@ -94,7 +95,7 @@ window.PUBLICATIONS = [
     publisher: "Springer",
     doi: "10.1140/epjs/s11734-025-01703-y",
     note: { tr: "SCI-E", en: "SCI-E" },
-    citations: 13,
+    citations: 21,
     featured: true
   },
 
@@ -111,7 +112,7 @@ window.PUBLICATIONS = [
     publisher: "Wiley",
     doi: "10.1002/qute.202400084",
     note: { tr: "SCI-E", en: "SCI-E" },
-    citations: 38,
+    citations: 52,
     featured: true
   },
 
@@ -143,7 +144,7 @@ window.PUBLICATIONS = [
     publisher: "Elsevier",
     doi: "10.1016/j.cag.2023.04.008",
     note: { tr: "SCI-E", en: "SCI-E" },
-    citations: 39,
+    citations: 45,
     featured: true
   },
 
@@ -161,7 +162,7 @@ window.PUBLICATIONS = [
     publisher: "Springer",
     doi: "10.1007/978-3-031-43401-3_22",
     note: { tr: "Lecce, İtalya", en: "Lecce, Italy" },
-    citations: 11,
+    citations: 14,
     featured: false
   },
 
