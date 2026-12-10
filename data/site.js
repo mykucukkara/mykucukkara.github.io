@@ -63,17 +63,21 @@ window.SITE = {
   /* --- TÜRKÇE ---------------------------------------------------------- */
   tr: {
     htmlLang: "tr",
-    role: "Arş. Gör. Dr.",
+    role: "Dr. Öğr. Üyesi",
     department: "Bilgisayar Mühendisliği Bölümü",
     faculty: "Teknoloji Fakültesi",
     university: "Sakarya Uygulamalı Bilimler Üniversitesi",
     office: "T3-354",
 
-    // İdari görev. Boş bırakırsanız ana sayfadaki satır hiç görünmez.
-    adminRole: "Koordinatör Yardımcısı · Üniversite-İş Dünyası İş Birliği Koordinatörlüğü",
+    // İdari görevler. Her öğe ana sayfada ayrı bir satır olur.
+    // Boş liste ([]) bırakırsanız bu satırlar hiç görünmez.
+    adminRole: [
+      "Bölüm Başkan Yardımcısı · Bilgisayar Mühendisliği Bölümü",
+      "Koordinatör Yardımcısı · Üniversite-İş Dünyası İş Birliği Koordinatörlüğü"
+    ],
 
     siteTitle: "Muhammed Yusuf Küçükkara",
-    metaDescription: "Muhammed Yusuf Küçükkara — Arş. Gör. Dr., Sakarya Uygulamalı Bilimler Üniversitesi Bilgisayar Mühendisliği. Kuantum makine öğrenmesi, siber güvenlik ve genişletilmiş gerçeklik üzerine araştırmalar.",
+    metaDescription: "Muhammed Yusuf Küçükkara — Dr. Öğr. Üyesi, Sakarya Uygulamalı Bilimler Üniversitesi Bilgisayar Mühendisliği. Kuantum makine öğrenmesi, siber güvenlik ve genişletilmiş gerçeklik üzerine araştırmalar.",
 
     nav: {
       home:         "hakkımda",
@@ -128,7 +132,7 @@ window.SITE = {
     /* --- Ana sayfa --- */
     home: {
       bio: [
-        "Sakarya Uygulamalı Bilimler Üniversitesi Teknoloji Fakültesi Bilgisayar Mühendisliği Bölümü'nde araştırma görevlisiyim. Çalışmalarım <strong>kuantum makine öğrenmesinin siber güvenlik problemlerine uygulanması</strong> üzerinde yoğunlaşıyor: kuantum sinir ağları ve varyasyonel kuantum sınıflandırıcılarıyla saldırı tespiti, DDoS sınıflandırması ve nesnelerin interneti güvenliği.",
+        "Sakarya Uygulamalı Bilimler Üniversitesi Teknoloji Fakültesi Bilgisayar Mühendisliği Bölümü'nde Dr. Öğretim Üyesiyim. Çalışmalarım <strong>kuantum makine öğrenmesinin siber güvenlik problemlerine uygulanması</strong> üzerinde yoğunlaşıyor: kuantum sinir ağları ve varyasyonel kuantum sınıflandırıcılarıyla saldırı tespiti, DDoS sınıflandırması ve nesnelerin interneti güvenliği.",
         "Doktoramı 2026'da Sakarya Üniversitesi'nde, “A New Hybrid Quantum Neural Network Model for Attack Detection in Cybersecurity” başlıklı tezle tamamladım; çalışma <strong>TÜBİTAK BİDEB 2211-C Yurt İçi Öncelikli Alanlar Doktora Burs Programı</strong> kapsamında desteklendi. Lisans ve yüksek lisans derecelerimi Karabük Üniversitesi Bilgisayar Mühendisliği Bölümü'nden aldım.",
         "2025'in ilk yarısında <strong>Letonya Üniversitesi Kuantum Hesaplama Bilimi Merkezi</strong>'nde, 2023 baharında ise İtalya'da <strong>Salento Üniversitesi</strong>'nde misafir araştırmacı olarak bulundum. Kuantum makine öğrenmesinin yanı sıra <strong>sanal ve genişletilmiş gerçeklik</strong> alanında çalışıyorum; mimarlık ve cerrahi eğitiminde iş birlikçi VR ortamları üzerine yayınlarım bulunuyor."
       ],
@@ -216,7 +220,7 @@ window.SITE = {
   /* --- ENGLISH --------------------------------------------------------- */
   en: {
     htmlLang: "en",
-    role: "Research Assistant, Ph.D.",
+    role: "Assistant Professor",
     department: "Department of Computer Engineering",
     faculty: "Faculty of Technology",
     university: "Sakarya University of Applied Sciences",
@@ -224,10 +228,13 @@ window.SITE = {
 
     // Birimin resmî İngilizce adı üniversitenin sitesinde bulunamadı;
     // kurum başka bir karşılık kullanıyorsa burayı ona göre düzeltin.
-    adminRole: "Deputy Coordinator · University–Business Collaboration Coordinatorship",
+    adminRole: [
+      "Deputy Head of Department · Department of Computer Engineering",
+      "Deputy Coordinator · University–Business Collaboration Coordinatorship"
+    ],
 
     siteTitle: "Muhammed Yusuf Küçükkara",
-    metaDescription: "Muhammed Yusuf Küçükkara — Research Assistant, Ph.D., Department of Computer Engineering, Sakarya University of Applied Sciences. Research on quantum machine learning, cyber security and extended reality.",
+    metaDescription: "Muhammed Yusuf Küçükkara — Assistant Professor, Department of Computer Engineering, Sakarya University of Applied Sciences. Research on quantum machine learning, cyber security and extended reality.",
 
     nav: {
       home:         "about",
@@ -281,7 +288,7 @@ window.SITE = {
 
     home: {
       bio: [
-        "I am a research assistant in the Department of Computer Engineering, Faculty of Technology, Sakarya University of Applied Sciences. My work centres on <strong>applying quantum machine learning to cyber security problems</strong>: intrusion detection with quantum neural networks and variational quantum classifiers, DDoS classification, and Internet of Things security.",
+        "I am an Assistant Professor in the Department of Computer Engineering, Faculty of Technology, Sakarya University of Applied Sciences. My work centres on <strong>applying quantum machine learning to cyber security problems</strong>: intrusion detection with quantum neural networks and variational quantum classifiers, DDoS classification, and Internet of Things security.",
         "I completed my Ph.D. in 2026 at Sakarya University with the dissertation “A New Hybrid Quantum Neural Network Model for Attack Detection in Cybersecurity”, supported by the <strong>TÜBİTAK BİDEB 2211-C National Priority Areas Doctoral Scholarship Programme</strong>. I hold B.Sc. and M.Sc. degrees in Computer Engineering from Karabük University.",
         "In the first half of 2025 I was a visiting researcher at the <strong>Center for Quantum Computing Science, University of Latvia</strong>, and in spring 2023 at the <strong>University of Salento</strong> in Italy. Alongside quantum machine learning I work on <strong>virtual and extended reality</strong>, with publications on collaborative VR environments in architectural and surgical education."
       ],

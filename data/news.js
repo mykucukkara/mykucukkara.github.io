@@ -15,6 +15,22 @@
 window.NEWS = [
 
   {
+    date: "2026-11",
+    text: {
+      tr: "Bölümümüzde <strong>Dr. Öğretim Üyesi</strong> olarak göreve başladım; aynı ay <strong>Bölüm Başkan Yardımcılığı</strong> görevini de üstlendim.",
+      en: "Joined the department as an <strong>Assistant Professor</strong>, and in the same month took up the role of <strong>Deputy Head of Department</strong>."
+    }
+  },
+
+  {
+    date: "2026-08",
+    text: {
+      tr: "Marmara Bölgesi'nde önceden eğitilmiş derin öğrenme faz belirleyicilerinin operasyonel değerlendirmesini sunan çalışmamız <a href=\"https://doi.org/10.1007/s10950-026-10445-w\"><em>Journal of Seismology</em></a> dergisinde yayımlandı.",
+      en: "Our operational evaluation of pretrained deep learning phase pickers in the Marmara Region was published in <a href=\"https://doi.org/10.1007/s10950-026-10445-w\"><em>Journal of Seismology</em></a>."
+    }
+  },
+
+  {
     date: "2026-05",
     text: {
       tr: "“A New Hybrid Method: CDRL-QNN for Stable IoT Intrusion Detection” başlıklı çalışmamız <a href=\"https://doi.org/10.3390/math14101608\"><em>Mathematics</em></a> dergisinde yayımlandı.",

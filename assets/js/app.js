@@ -422,8 +422,10 @@
             '<span><strong>' + esc(t.role) + '</strong></span>' +
             '<span>' + esc(t.department) + (t.faculty ? ', ' + esc(t.faculty) : '') + '</span>' +
             '<span>' + esc(t.university) + '</span>' +
-            // İdari görev (varsa) ayrı ve daha sönük bir satırda
-            (t.adminRole ? '<span class="admin-role">' + esc(t.adminRole) + '</span>' : '') +
+            // İdari görevler (varsa) ayrı ve daha sönük satırlarda
+            [].concat(t.adminRole || []).filter(Boolean).map(function (r) {
+              return '<span class="admin-role">' + esc(r) + '</span>';
+            }).join('') +
           '</div>' +
           '<div class="link-row">' + linkChips(t) + '</div>' +
           '<div class="meta-row">' +

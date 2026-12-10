@@ -56,7 +56,16 @@ window.CV = {
 
   experience: [
     {
-      period: { tr: "Oca 2022 – günümüz", en: "Jan 2022 – present" },
+      period: { tr: "Kas 2026 – günümüz", en: "Nov 2026 – present" },
+      title: { tr: "Dr. Öğretim Üyesi", en: "Assistant Professor" },
+      org: {
+        tr: "Sakarya Uygulamalı Bilimler Üniversitesi, Teknoloji Fakültesi, Bilgisayar Mühendisliği Bölümü",
+        en: "Sakarya University of Applied Sciences, Faculty of Technology, Department of Computer Engineering"
+      },
+      note: { tr: "", en: "" }
+    },
+    {
+      period: { tr: "Oca 2022 – Kas 2026", en: "Jan 2022 – Nov 2026" },
       title: { tr: "Araştırma Görevlisi", en: "Research / Teaching Assistant" },
       org: {
         tr: "Sakarya Uygulamalı Bilimler Üniversitesi, Teknoloji Fakültesi, Bilgisayar Mühendisliği Bölümü",
@@ -116,6 +125,15 @@ window.CV = {
      listelenir. Görev tanımı aşağıda birimin genel kapsamıyla yazıldı —
      kendi sorumluluk alanınıza göre daraltıp değiştirebilirsiniz. */
   administrative: [
+    {
+      period: { tr: "Kas 2026 – günümüz", en: "Nov 2026 – present" },
+      title: { tr: "Bölüm Başkan Yardımcısı", en: "Deputy Head of Department" },
+      org: {
+        tr: "Bilgisayar Mühendisliği Bölümü, Teknoloji Fakültesi, Sakarya Uygulamalı Bilimler Üniversitesi",
+        en: "Department of Computer Engineering, Faculty of Technology, Sakarya University of Applied Sciences"
+      },
+      note: { tr: "", en: "" }
+    },
     {
       period: { tr: "May 2026 – günümüz", en: "May 2026 – present" },
       title: { tr: "Koordinatör Yardımcısı", en: "Deputy Coordinator" },

@@ -31,6 +31,25 @@
 window.PUBLICATIONS = [
 
   {
+    key: "tezel2026phasepickers",
+    year: 2026,
+    type: "journal",
+    authors: [
+      "Tezel, Timur", "Erden, Caner", "Küçükkara, Muhammed Yusuf",
+      "Arıkan, Hazal", "Yanık, Kenan", "Utkucu, Murat"
+    ],
+    title: "Operational evaluation of pretrained deep learning phase pickers in the Marmara Region",
+    venue: "Journal of Seismology",
+    volume: "30",
+    number: "5",
+    pages: "87",
+    publisher: "Springer",
+    doi: "10.1007/s10950-026-10445-w",
+    note: { tr: "SCI-E", en: "SCI-E" },
+    featured: true
+  },
+
+  {
     key: "kucukkara2026cdrlqnn",
     year: 2026,
     type: "journal",

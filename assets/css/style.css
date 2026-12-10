@@ -287,6 +287,12 @@ main { padding: 44px 0 8px; }
   font-size: .88rem;
   color: var(--faint);
 }
+/* Birden fazla idari görev: ayraç yalnızca ilk satırın üstünde */
+.profile-role .admin-role + .admin-role {
+  margin-top: 2px;
+  padding-top: 0;
+  border-top: 0;
+}
 
 .profile-photo {
   flex: 0 0 auto;
